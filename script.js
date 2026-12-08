@@ -41,7 +41,7 @@ function calculate() {
     let resultHTML = `
         <div class="result-item eco">
             <div>
-                <div class="label">🌿 Экологичный</div>
+                <div class="label">Экологичный</div>
                 <div style="font-size: 0.85em; color: #555;">Бумажный наполнитель + картон</div>
             </div>
             <div class="details">
@@ -51,7 +51,7 @@ function calculate() {
         </div>
         <div class="result-item standard">
             <div>
-                <div class="label">📦 Стандартный</div>
+                <div class="label">Стандартный</div>
                 <div style="font-size: 0.85em; color: #555;">Картон + пузырчатая плёнка</div>
             </div>
             <div class="details">
@@ -61,7 +61,7 @@ function calculate() {
         </div>
         <div class="result-item cheap">
             <div>
-                <div class="label">💰 Дешёвый</div>
+                <div class="label">Дешёвый</div>
                 <div style="font-size: 0.85em; color: #555;">Полиэтиленовый пакет</div>
             </div>
             <div class="details">
@@ -74,9 +74,9 @@ function calculate() {
     // Рекомендация (простая логика: если хрупкий — советуем стандартный или эко; если нет — можно дешёвый)
     let recommendation = '';
     if (fragile) {
-        recommendation = '🌟 Рекомендуем <strong>экологичный</strong> или <strong>стандартный</strong> вариант для защиты хрупкого товара. Экологичный выгоднее по углеродному следу.';
+        recommendation = 'Рекомендуем <strong>экологичный</strong> или <strong>стандартный</strong> вариант для защиты хрупкого товара. Экологичный выгоднее по углеродному следу.';
     } else {
-        recommendation = '💡 Для нехрупкого товара можно выбрать <strong>дешёвый</strong> вариант, но экологичный поможет снизить вред для природы.';
+        recommendation = 'Для нехрупкого товара можно выбрать <strong>дешёвый</strong> вариант, но экологичный поможет снизить вред для природы.';
     }
 
     resultHTML += `<div class="recommendation">${recommendation}</div>`;
