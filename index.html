@@ -3,14 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Эко-Упаковка — калькулятор для продавцов</title>
+    <title>Эко-Упаковка — Умная упаковка. Чистая планета.</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Подключаем фирменный шрифт Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>Эко-Упаковка</h1>
-            <p class="subtitle">Рассчитайте оптимальную упаковку для вашего товара за 30 секунд</p>
+            <div class="logo-area">
+                <span class="logo-icon"></span>
+                <h1>Эко-Упаковка</h1>
+            </div>
+            <p class="subtitle">Умная упаковка. Чистая планета.</p>
         </header>
 
         <div class="card">
@@ -43,15 +50,18 @@
             <h2>Результаты расчёта</h2>
             <div id="results-content"></div>
         </div>
-        <div class="telegram-block">
-    <a href="#" class="tg-btn" onclick="alert('Telegram-бот находится в разработке и скоро появится!'); return false;">
-        Перейти в Telegram-бота
-    </a>
-</div>
 
-<footer>
-    <p>© 2026 Эко-Упаковка</p>
-</footer>
+        <!-- Блок с кнопкой Telegram (стилизован под брендбук) -->
+        <div class="telegram-block">
+            <a href="#" class="tg-btn" onclick="alert('Telegram-бот находится в разработке и скоро появится!'); return false;">
+                <span class="btn-icon"></span> Начать подбор
+            </a>
+        </div>
+
+        <footer>
+            <p class="slogan">Выбирай упаковку осознанно.</p>
+            <p class="copyright">© 2026 Эко-Упаковка.</p>
+        </footer>
     </div>
     <script src="script.js"></script>
 </body>
