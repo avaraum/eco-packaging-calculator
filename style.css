@@ -155,3 +155,30 @@ footer {
     font-size: 0.9em;
     margin-top: 30px;
 }
+
+/* Стили для кнопки Telegram */
+.telegram-block {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tg-btn {
+    display: inline-block;
+    background: #0088cc;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background 0.3s, transform 0.1s;
+    box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+}
+
+.tg-btn:hover {
+    background: #0077b3;
+}
+
+.tg-btn:active {
+    transform: scale(0.98);
+    }
